@@ -1,0 +1,16 @@
+
+## Dead Air II
+
+### 250
+
+**Author:** `jasuskixd`
+
+Twenty years after the Cordyceps outbreak, a long-abandoned FEDRA evacuation terminal mysteriously comes back online.
+
+Every dusk, the voice of a dead officer echoes through the quarantine zone, drawing the infected closer to twelve survivors awaiting a Firefly rescue.
+
+The last Firefly operator left behind a fractured system, conflicting testimonies and one final transmission.
+
+Silence the broadcast before nightfall. And when you're lost in the darkness, look for the light.
+
+[Dead Air II](https://bypassctf.isdf.tech/play/dead-air)
