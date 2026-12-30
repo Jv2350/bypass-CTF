@@ -1,0 +1,2 @@
+
+`BYPASS_CTF{YOu_GOt_FlaG}`
