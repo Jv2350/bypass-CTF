@@ -1,0 +1,1 @@
+`BYPASS_CTF{l00k_f0r_th3_l1ght_ef1d806bca9d04b322cb94f2cb6acc34b3d17796180c42fc}`
